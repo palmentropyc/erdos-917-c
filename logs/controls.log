@@ -1,0 +1,37 @@
+refused as expected  target lowered by 1/10000 [verify_plain.py]: FAILED: (F1) is violated
+refused as expected  target lowered by 1/10000 [verify_arrays.py]: FAILED: (F1) is violated
+refused as expected  only the graphs with K5 left out in (F1), so that the join of K2 and C5 is kept [verify_plain.py]: FAILED: (F1) is violated
+refused as expected  only the graphs with K5 left out in (F1), so that the join of K2 and C5 is kept [verify_arrays.py]: FAILED: (F1) is violated
+refused as expected  Theorem F removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  Theorem F removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  degree bound for P removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  degree bound for P removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  Theorem D removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  Theorem D removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  Theorem R at matched pairs removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  Theorem R at matched pairs removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  Corollary R1 removed [verify_plain.py]: FAILED: (F3) is violated
+refused as expected  Corollary R1 removed [verify_arrays.py]: FAILED: (F3) is violated
+refused as expected  chain terms removed [verify_plain.py]: FAILED: (F1) is violated
+refused as expected  chain terms removed [verify_arrays.py]: FAILED: (F1) is violated
+refused as expected  terms (a) removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  terms (a) removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  terms (b) removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  terms (b) removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  terms (f) removed [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  terms (f) removed [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  terms (i) removed [verify_plain.py]: FAILED: (F3) is violated
+refused as expected  terms (i) removed [verify_arrays.py]: FAILED: (F3) is violated
+refused as expected  mu replaced by 0 [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  mu replaced by 0 [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  kappa replaced by 0 [verify_plain.py]: FAILED: (F3) is violated
+refused as expected  kappa replaced by 0 [verify_arrays.py]: FAILED: (F3) is violated
+refused as expected  negative weight [verify_plain.py]: FAILED: negative or repeated weight in d
+refused as expected  negative weight [verify_arrays.py]: FAILED: negative, repeated or misplaced weight in d
+refused as expected  repeated key [verify_plain.py]: FAILED: negative or repeated weight in a
+refused as expected  repeated key [verify_arrays.py]: FAILED: negative, repeated or misplaced weight in a
+refused as expected  signs changed in a labelled square [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  signs changed in a labelled square [verify_arrays.py]: FAILED: (F2) is violated
+refused as expected  two types exchanged [verify_plain.py]: FAILED: (F2) is violated
+refused as expected  two types exchanged [verify_arrays.py]: FAILED: (F2) is violated
+CONTROLS AS EXPECTED

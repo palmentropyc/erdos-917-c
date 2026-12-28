@@ -1,0 +1,4 @@
+(F3) types: 30   largest value -6.642e-04
+(F2) allowed: 228299 of 287496   largest value -2.894e-11   2 s
+(F1) graphs: 985 of 1044   largest left side 0.298798522   target 747/2500   25 s
+VERIFIED: (F1), (F2), (F3) hold with 747/2500

@@ -1,0 +1,10 @@
+ok      family: 33 6-critical graphs with 8 to 30 vertices
+ok      Theorem D: 4817 cases, 30 with a positive left side, largest value of left - right: -1
+ok      Theorem D, control: without the low vertices in the definition of b the inequality fails in 1420 cases
+ok      Theorem F: 83 cases (68 more did not satisfy the hypothesis on colours), 8 with b_A b_B > 0, smallest slack 4, M < b_A b_B in 0 cases
+ok      Theorem F, control: without the low vertices in the definition of b the inequality fails in 11 cases
+ok      Theorem R: 396 cases, smallest value of left - right without the constant: -5
+ok      Theorem R, control: with the factor 1 in place of 2 for the centre the inequality fails in 72 cases
+ok      Corollary R1: 93 cases with Y not empty, smallest slack without the constant: 0
+ok      Corollary R2: 151 cases with edges in N(u), smallest slack: 0
+LEMMA TESTS AS EXPECTED  37 s

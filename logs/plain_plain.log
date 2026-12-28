@@ -1,0 +1,5 @@
+(F3) configurations: 1800   largest value -8.331e-04   0 s
+(F2) configurations: 8213   largest value -4.597e-06   2 s
+(F1) left out: 6 graphs with K5; other graphs with a blocked edge, as degree sequences: []
+(F1) graphs: 150 of 156   largest left side 0.301556415   target 377/1250   4 s
+VERIFIED: (F1), (F2), (F3) hold with 377/1250  (no chain terms are used)
